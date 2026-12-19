@@ -58,7 +58,8 @@ In this project, a synthetic localhost scan is used to practise reading and inte
 
 **Detailed Project Report – Google Drive:**
 
-[Click Here to View the Complete Project Report](# EdBytes Task 5 – Read a Bounded Lab Scan
+https://docs.google.com/document/d/1N-ZLgH4-DqqBHdl7wIbISQoi51IL9s1xK_ib4G3wEjw/edit?usp=sharing)
+
 
 ## 1. Project Overview
 
